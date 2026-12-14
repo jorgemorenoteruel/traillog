@@ -1,7 +1,7 @@
 /* TrailLog Pro — guarda la app en el dispositivo para que abra sin conexión. No toca tus datos ni las peticiones a otros sitios. */
-const VERSION = '2026.12.9';
+const VERSION = '2026.12.14';
 const CACHE = 'traillog-pro-' + VERSION;
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'icon-180.png'];
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-v2-192.png', 'icon-v2-512.png', 'icon-v2-maskable-512.png', 'icon-v2-180.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
