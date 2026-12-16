@@ -1,5 +1,5 @@
 /* TrailLog Pro — guarda la app en el dispositivo para que abra sin conexión. No toca tus datos ni las peticiones a otros sitios. */
-const VERSION = '2026.12.17';
+const VERSION = '2026.12.19';
 const CACHE = 'traillog-pro-' + VERSION;
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-v2-192.png', 'icon-v2-512.png', 'icon-v2-maskable-512.png', 'icon-v2-180.png'];
 
